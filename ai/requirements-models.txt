@@ -1,0 +1,7 @@
+# Only needed for AI_MODE=full (large downloads: roughly 3 GB with the models).
+-r requirements.txt
+torch
+transformers>=4.40
+sentence-transformers>=2.7
+sentencepiece
+protobuf
